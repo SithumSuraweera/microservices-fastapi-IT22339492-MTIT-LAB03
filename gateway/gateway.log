@@ -1,0 +1,11 @@
+2026-02-25 19:46:49,065 - INFO - Incoming Request \u2192 GET /read
+2026-02-25 19:46:49,069 - INFO - Response \u2190 GET /read Status: 200 Time: 4.21ms
+2026-02-25 19:47:57,456 - INFO - Incoming Request \u2192 POST /login
+2026-02-25 19:47:57,468 - INFO - Response \u2190 POST /login Status: 200 Time: 11.68ms
+2026-02-25 19:48:35,114 - INFO - Incoming Request \u2192 GET /gateway/students
+2026-02-25 19:48:35,760 - INFO - HTTP Request: GET http://localhost:8001/api/students "HTTP/1.1 200 OK"
+2026-02-25 19:48:35,760 - INFO - Response \u2190 GET /gateway/students Status: 200 Time: 646.05ms
+2026-02-25 19:48:53,269 - INFO - Incoming Request \u2192 GET /gateway/gateway.log
+2026-02-25 19:48:53,271 - INFO - Response \u2190 GET /gateway/gateway.log Status: 404 Time: 2.52ms
+2026-02-25 20:05:29,571 - INFO - Incoming Request \u2192 GET /gateway/students/9999
+2026-02-25 20:05:29,580 - INFO - Response \u2190 GET /gateway/students/9999 Status: 401 Time: 9.24ms
